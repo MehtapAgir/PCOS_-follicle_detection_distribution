@@ -1,0 +1,16 @@
+# Pinned to known-stable releases for reproducibility, deliberately avoiding
+# the newest major-version bumps (e.g. numpy 2.5.x, pandas 3.0.x) that can
+# introduce breaking API changes. IMPORTANT: these are reasonable defaults,
+# not necessarily the exact versions used to train the original model --
+# if you still have the original training environment, run `pip freeze`
+# there and replace these pins with the exact versions used, so reviewers
+# (or you, in six months) can reproduce the original results exactly.
+
+ultralytics==8.3.40
+shapely==2.0.6
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.9.2
+pydicom==2.4.4
+openpyxl==3.1.5
+scipy==1.13.1
