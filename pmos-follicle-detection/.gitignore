@@ -1,0 +1,16 @@
+# data and model files stay out of git
+*.pt
+*.pth
+*.onnx
+*.jpg
+*.jpeg
+*.dcm
+weights/
+work/
+frontiers_ovarian/
+frontiers_export_v1/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.log

@@ -1,0 +1,11 @@
+rfdetr>=1.12
+ultralytics>=8.4
+torch
+opencv-python
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+matplotlib
+openpyxl
